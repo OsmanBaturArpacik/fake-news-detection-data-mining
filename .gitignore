@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
+
+venv/
+env/
+__pycache__/
+*.pyc
+
+*.csv
+
